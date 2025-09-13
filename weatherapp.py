@@ -47,7 +47,7 @@ def data_get():
 win = Tk()
 win.title("Weather App") 
 win.config(bg="skyblue")
-win.geometry("550x650")
+win.geometry("550x550")
 
 # Title
 name_label = Label(win, text="🌤 Weather App", font=("Times New Roman", 30, "bold"), bg="skyblue")
